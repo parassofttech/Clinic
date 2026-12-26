@@ -24,7 +24,7 @@ function App() {
     <>
       
     <BrowserRouter>
-    <Navbar/>
+    <Navbar onOpenBooking={() => handleOpenBooking(null)} />
 
     <HeroSection/>
     <ServicesGrid/>
