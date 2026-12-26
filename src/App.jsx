@@ -8,6 +8,7 @@ import DiagnosticsSection from './components/DiagnosticsSection'
 import PatientReviews from './components/PatientReviews'
 import LocationAndHours from './components/LocationAndHours'
 import BookingDrawer from './components/BookingDrawer'
+import Footer from './components/Footer'
 
 function App() {
   
@@ -37,6 +38,7 @@ function App() {
         onClose={() => setBookingOpen(false)}
         initialData={bookingPayload}
       />
+      <Footer/>
     </BrowserRouter>
 
     </>
