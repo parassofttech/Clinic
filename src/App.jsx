@@ -11,6 +11,14 @@ import BookingDrawer from './components/BookingDrawer'
 
 function App() {
   
+  const [bookingOpen, setBookingOpen] = useState(false);
+  const [bookingPayload, setBookingPayload] = useState(null);
+
+  const handleOpenBooking = (payload = null) => {
+    setBookingPayload(payload);
+    setBookingOpen(true);
+  };
+
   return (
     <>
       
@@ -23,7 +31,12 @@ function App() {
     <DiagnosticsSection/>
     <PatientReviews/>
     <LocationAndHours/>
-    <BookingDrawer/>
+    <BookingDrawer inline initialData={bookingPayload} />
+    <BookingDrawer
+        isOpen={bookingOpen}
+        onClose={() => setBookingOpen(false)}
+        initialData={bookingPayload}
+      />
     </BrowserRouter>
 
     </>
