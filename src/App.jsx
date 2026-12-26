@@ -7,6 +7,7 @@ import DoctorsShowcase from './components/DoctorsShowcase'
 import DiagnosticsSection from './components/DiagnosticsSection'
 import PatientReviews from './components/PatientReviews'
 import LocationAndHours from './components/LocationAndHours'
+import BookingDrawer from './components/BookingDrawer'
 
 function App() {
   
@@ -22,6 +23,7 @@ function App() {
     <DiagnosticsSection/>
     <PatientReviews/>
     <LocationAndHours/>
+    <BookingDrawer/>
     </BrowserRouter>
 
     </>
