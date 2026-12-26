@@ -9,6 +9,8 @@ import PatientReviews from './components/PatientReviews'
 import LocationAndHours from './components/LocationAndHours'
 import BookingDrawer from './components/BookingDrawer'
 import Footer from './components/Footer'
+import ClinicGallery from './components/ClinicGallery'
+import FAQSection from './components/FAQSection'
 
 function App() {
   
@@ -32,6 +34,8 @@ function App() {
     <DiagnosticsSection/>
     <PatientReviews/>
     <LocationAndHours/>
+    <ClinicGallery onOpenBooking="{handleOpenBooking}"/>
+    <FAQSection onOpenBooking="{handleOpenBooking}"/>
     <BookingDrawer inline initialData={bookingPayload} />
     <BookingDrawer
         isOpen={bookingOpen}
